@@ -1,16 +1,52 @@
-# React + Vite
+# Rock Cans
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Party essentials, delivered fast. Rock Cans is a quick-commerce web app for cold drinks, ice and snacks, with age-confirmed access to alcohol.
 
-Currently, two official plugins are available:
+Instead of last-minute store runs before a party, customers will be able to order soft drinks, hard drinks (for legal-age customers), ice and snacks in one place and get them delivered quickly.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Current Status
 
-## React Compiler
+Work in progress. The authentication UI is built; the storefront and backend are next.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- [x] Login page with form validation
+- [x] Signup page with password confirmation
+- [x] Legal drinking age confirmation
+- [x] Responsive layout
+- [ ] Product listing (cold drinks, ice, snacks)
+- [ ] Cart and checkout
+- [ ] Backend and real authentication
 
-## Expanding the Oxlint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- React (functional components, props, state with hooks)
+- Vite
+- Plain CSS
+
+## Getting Started
+
+Make sure Node.js (LTS) is installed, then:
+
+```bash
+git clone https://github.com/KalalRitesh/rock-cans.git
+cd rock-cans
+npm install
+npm run dev
+```
+
+Open the local URL shown in the terminal (usually http://localhost:5173).
+
+## Project Structure
+
+```
+src/
+  App.jsx            Switches between the login and signup pages
+  Login.jsx          Login form with validation
+  Signup.jsx         Signup form with validation
+  InputField.jsx     Reusable input component
+  IceBackground.jsx  SVG ice and can scene
+  Login.css          Styles
+```
+
+## Author
+
+Ritesh Kalal
